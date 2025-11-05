@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "AuthServer\\AuthServer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "DocApp\\DocApp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
